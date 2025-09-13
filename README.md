@@ -7,11 +7,11 @@ NeonTasks is a modern, feature-rich to-do list application for Android, built en
 ---
 ## 📸 Screenshots
 
-*To complete this section, take screenshots of the running app and replace the placeholder text below with your images.*
-
-| Home Screen | Completed Tasks | New Task Screen | Edit Task Screen |
+| Home Screen | Completed Tasks | New Task Screen | Edit Task |
 | :---: |:---:|:---:|:---:|
-| *(Your Screenshot Here)* | *(Your Screenshot Here)* | *(Your Screenshot Here)* | *(Your Screenshot Here)* |
+| ![Home Screen with Tasks](https://github.com/user-attachments/assets/4c208e5d-c0b1-4966-85d4-01efb996a43c) | ![Completed Tasks Screen](https://github.com/user-attachments/assets/8b5a0b63-798b-414e-a8c8-ec9fc1bf14f8) | ![New Task Screen](https://github.com/user-attachments/assets/015ca435-6b35-4f78-895b-6665ce9b7225) | ![Edit Task Screen](https://github.com/user-attachments/assets/af448701-8f3d-483f-9148-7267b157cfc2) |
+| *An empty state is also handled gracefully.* | *Empty Completed Screen* | | |
+| ![Empty Home Screen](https://github.com/user-attachments/assets/f1a6606f-3f99-4f78-a072-53b08a8bbb7f) | ![Empty Completed Screen](https://github.com/user-attachments/assets/88312146-64a8-4c3f-9350-843e3dd71853) | | |
 
 ---
 
